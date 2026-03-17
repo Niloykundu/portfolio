@@ -1,8 +1,14 @@
 export default function Footer({ profile }) {
   return (
     <footer className="footer">
-      <span>© {new Date().getFullYear()} {profile?.name || "Video Editor"}</span>
-      <span>Built with React + Three.js</span>
+      <div className="footer-left">
+        <span>© {new Date().getFullYear()} {profile?.name || "EditorPort"}. All rights reserved.</span>
+      </div>
+      <div className="footer-links">
+        <span>Privacy Policy</span>
+        <span>Terms of Service</span>
+      </div>
+      <div className="footer-note">Made with passion for motion</div>
     </footer>
   );
 }
